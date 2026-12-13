@@ -1,0 +1,29 @@
+[
+    {
+        "id": "srv_0001",
+        "plaka": "35 ABC 123",
+        "arac": "Renault Clio",
+        "musteri": "Ahmet Yılmaz",
+        "islem": "Yağ değişimi",
+        "ucret": 1500,
+        "durum": "serviste"
+    },
+    {
+        "id": "srv_0003",
+        "plaka": "34 DEF 789",
+        "arac": "Toyota Corolla",
+        "musteri": "Mehmet Kaya",
+        "islem": "Lastik değişimi",
+        "ucret": 4200,
+        "durum": "teslim edildi"
+    },
+    {
+        "id": "srv_6b1e89edbfd6d",
+        "plaka": "35 AEC 715",
+        "arac": "Renault Megane",
+        "musteri": "Ayşe Demir",
+        "islem": "Balata değişimi",
+        "ucret": 2800,
+        "durum": "hazır"
+    }
+]
